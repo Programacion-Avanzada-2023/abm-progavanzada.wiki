@@ -1,4 +1,3 @@
-## Validaciones de Input
 Cada vista y controlador hace todo tipo de validaciones antes de ir hacia la entidad para mutar dentro de la base de datos. El flujo de validacion es algo asi:
 1. Usuario ingresa un dato no validable por componente
 2. Vista valida cada cambio en el componente contra las reglas de dicho campo
